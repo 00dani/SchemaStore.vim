@@ -440,7 +440,7 @@ export const schemata =
     ]
   },
   {
-    "url": "https://www.schemastore.org/aiproj-1.11.json",
+    "url": "https://www.schemastore.org/aiproj-1.12.json",
     "description": "Settings for project analysis by the Application Inspector",
     "name": ".aiproj.json",
     "versions": {
@@ -454,6 +454,7 @@ export const schemata =
       "1.8": "https://www.schemastore.org/aiproj-1.8.json",
       "1.9": "https://www.schemastore.org/aiproj-1.9.json",
       "1.10": "https://www.schemastore.org/aiproj-1.10.json",
+      "1.12": "https://www.schemastore.org/aiproj-1.12.json",
       "1.11": "https://www.schemastore.org/aiproj-1.11.json",
       "1.0": "https://www.schemastore.org/aiproj-1.0.json"
     },
@@ -488,7 +489,7 @@ export const schemata =
     ]
   },
   {
-    "url": "https://www.schemastore.org/abc-clinical-demand-forecast-6.0.0.json",
+    "url": "https://www.schemastore.org/abc-clinical-demand-forecast-6.1.0.json",
     "description": "ABCClinicalDemandForecast defining the structure of clinical trial demand forecasting data in ABC-Plan",
     "name": "ABCClinicalDemandForecast",
     "versions": {
@@ -497,6 +498,7 @@ export const schemata =
       "6.0.0": "https://www.schemastore.org/abc-clinical-demand-forecast-6.0.0.json",
       "5.2.0": "https://www.schemastore.org/abc-clinical-demand-forecast-5.2.0.json",
       "5.1.0": "https://www.schemastore.org/abc-clinical-demand-forecast-5.1.0.json",
+      "6.1.0": "https://www.schemastore.org/abc-clinical-demand-forecast-6.1.0.json",
       "5.3.0": "https://www.schemastore.org/abc-clinical-demand-forecast-5.3.0.json",
       "1.0.0": "https://www.schemastore.org/abc-clinical-demand-forecast-1.0.0.json",
       "2.0.0": "https://www.schemastore.org/abc-clinical-demand-forecast-2.0.0.json",
@@ -507,7 +509,7 @@ export const schemata =
     ]
   },
   {
-    "url": "https://www.schemastore.org/abc-supply-plan-14.3.0.json",
+    "url": "https://www.schemastore.org/abc-supply-plan-14.5.0.json",
     "description": "ABCSupplyPlan representing all the state for performing inventory optimization and expiry analysis in ABC-Plan MasterPlanner",
     "name": "ABCSupplyPlan",
     "versions": {
@@ -521,6 +523,7 @@ export const schemata =
       "12.0.0": "https://www.schemastore.org/abc-supply-plan-12.0.0.json",
       "11.2.0": "https://www.schemastore.org/abc-supply-plan-11.2.0.json",
       "14.1.0": "https://www.schemastore.org/abc-supply-plan-14.1.0.json",
+      "14.4.0": "https://www.schemastore.org/abc-supply-plan-14.4.0.json",
       "1.0.0": "https://www.schemastore.org/abc-supply-plan-1.0.0.json",
       "5.0.0": "https://www.schemastore.org/abc-supply-plan-5.0.0.json",
       "11.0.0": "https://www.schemastore.org/abc-supply-plan-11.0.0.json",
@@ -529,6 +532,7 @@ export const schemata =
       "11.3.0": "https://www.schemastore.org/abc-supply-plan-11.3.0.json",
       "4.0.0": "https://www.schemastore.org/abc-supply-plan-4.0.0.json",
       "10.0.0": "https://www.schemastore.org/abc-supply-plan-10.0.0.json",
+      "14.5.0": "https://www.schemastore.org/abc-supply-plan-14.5.0.json",
       "8.0.0": "https://www.schemastore.org/abc-supply-plan-8.0.0.json",
       "14.0.0": "https://www.schemastore.org/abc-supply-plan-14.0.0.json",
       "11.1.0": "https://www.schemastore.org/abc-supply-plan-11.1.0.json",
@@ -537,6 +541,14 @@ export const schemata =
     "fileMatch": [
       "abc-supply-plan-*.json"
     ]
+  },
+  {
+    "url": "https://www.schemastore.org/abc-rest-api-replace-supply-plan-contents-response-1.0.0.json",
+    "description": "ABCRestApiReplaceSupplyPlanContentsResponse defining the response the ABC-Plan REST API returns when it replaces a Supply Plan's contents",
+    "name": "ABCRestApiReplaceSupplyPlanContentsResponse",
+    "versions": {
+      "1.0.0": "https://www.schemastore.org/abc-rest-api-replace-supply-plan-contents-response-1.0.0.json"
+    }
   },
   {
     "url": "https://acp-protocol.dev/schemas/v1/attempts.schema.json",
@@ -636,6 +648,14 @@ export const schemata =
       "aiconfig.yaml",
       "*.aiconfig.yml",
       "*.aiconfig.yaml"
+    ]
+  },
+  {
+    "url": "https://standard.rand0m.ai/aieds/v2/aieds.schema.json",
+    "description": "AI Energy Disclosure Standard record: modeled energy and carbon for one AI subject",
+    "name": "AiEDs Disclosure Record",
+    "fileMatch": [
+      "*.aieds.json"
     ]
   },
   {
@@ -3601,6 +3621,23 @@ export const schemata =
     "fileMatch": [
       "**/.cosmoner/deployment.yaml",
       "**/.cosmoner/deployment.yml"
+    ]
+  },
+  {
+    "url": "https://crossly.net/schemas/automation-recipe-v1.json",
+    "description": "A portable Crossly (crossly.net) automation rule for resellers: trigger, conditions and actions across marketplaces",
+    "name": "Crossly automation recipe",
+    "fileMatch": [
+      "*.crossly-recipe.json"
+    ]
+  },
+  {
+    "url": "https://crossly.net/schemas/automation-recipe-bundle-v1.json",
+    "description": "Several Crossly (crossly.net) automation recipes in one file",
+    "name": "Crossly automation recipe bundle",
+    "fileMatch": [
+      "*.crossly-recipes.json",
+      "**/crossly-recipes/recipes/all.json"
     ]
   },
   {
@@ -6807,6 +6844,11 @@ export const schemata =
     ]
   },
   {
+    "url": "https://marco.melega.ai/schemas/marco-connect-config.v1.json",
+    "description": "Public configuration fields for the MARCO Connect widget",
+    "name": "MARCO Connect public configuration"
+  },
+  {
     "url": "https://ordu1453.github.io/mapcan/schema/v1.json",
     "description": "mapcan CAN signal map: buses, devices, frames and signals (CAN, CAN FD, CANopen, SAE J1939)",
     "name": "mapcan",
@@ -6912,6 +6954,14 @@ export const schemata =
     "name": "Metadata for a Bazel module",
     "fileMatch": [
       "**/modules/*/metadata.json"
+    ]
+  },
+  {
+    "url": "https://mahorobalab.github.io/metatext-spec/schemas/v1/metatext.schema.json",
+    "description": "Sidecar metadata (.metatext.jsonc) for plain-text tabular and log files (CSV, TSV, Log, JSONL)",
+    "name": "MetaText",
+    "fileMatch": [
+      "*.metatext.jsonc"
     ]
   },
   {
@@ -8414,6 +8464,15 @@ export const schemata =
     },
     "fileMatch": [
       "*.plotdown.json"
+    ]
+  },
+  {
+    "url": "https://stepan4002.github.io/plumbcheck/schema/contract-v1.schema.json",
+    "description": "PlumbCheck tool-call contract: fixtures, policies and assertions for testing AI agents' tool calls",
+    "name": "PlumbCheck contract",
+    "fileMatch": [
+      "*.plumbcheck.json",
+      "**/plumbcheck/*contract*.json"
     ]
   },
   {
@@ -15725,6 +15784,15 @@ export const schemata =
     "name": "itero.config.json",
     "fileMatch": [
       "itero.config.json"
+    ]
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Idevsec/creduent/main/schemas/agent.schema.json",
+    "description": "Creduent cryptographic identity document (creduent.json) for autonomous AI agents",
+    "name": "Creduent",
+    "fileMatch": [
+      "creduent.json",
+      "**/.well-known/creduent.json"
     ]
   }
 ]
