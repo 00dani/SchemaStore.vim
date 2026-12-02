@@ -3641,6 +3641,14 @@ export const schemata =
     ]
   },
   {
+    "url": "https://crossly.net/schemas/workflow-v1.json",
+    "description": "Crossly (crossly.net) workflow file, as Workflows export produces it",
+    "name": "Crossly workflow",
+    "fileMatch": [
+      "*.crossly-workflow.json"
+    ]
+  },
+  {
     "url": "https://www.schemastore.org/crowdin.json",
     "description": "Crowdin, a crowd-translation platform. Documentation: https://support.crowdin.com/configuration-file/",
     "name": "crowdin.yml",
@@ -9223,7 +9231,7 @@ export const schemata =
     ]
   },
   {
-    "url": "https://raw.githubusercontent.com/jsonresume/resume-schema/v1.0.0/schema.json",
+    "url": "https://jsonresume.org/schema.json",
     "description": "JSON résumé files",
     "name": "JSON Resume",
     "versions": {
@@ -12702,6 +12710,18 @@ export const schemata =
     "fileMatch": [
       "*.sw.json",
       "*.sw.yml"
+    ]
+  },
+  {
+    "url": "https://docs.shipstatic.com/ship.schema.json",
+    "description": "ShipStatic site configuration file. Documentation: https://docs.shipstatic.com/ship-json",
+    "name": "ShipStatic",
+    "fileMatch": [
+      "**/public/ship.json",
+      "**/dist/ship.json",
+      "**/build/ship.json",
+      "**/out/ship.json",
+      "**/_site/ship.json"
     ]
   },
   {
