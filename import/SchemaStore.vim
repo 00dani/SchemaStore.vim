@@ -7971,15 +7971,18 @@ export const schemata =
     ]
   },
   {
-    "url": "https://openskopos.org/schema/artifact/0.1.json",
+    "url": "https://openskopos.org/schema/artifact/latest.json",
     "description": "OpenSkopos document: the decisions that a team makes before an AI agent builds the work",
     "name": "OpenSkopos",
     "versions": {
-      "0.1": "https://openskopos.org/schema/artifact/0.1.json"
+      "0.1": "https://openskopos.org/schema/artifact/0.1.json",
+      "0.2": "https://openskopos.org/schema/artifact/0.2.json",
+      "0.3": "https://openskopos.org/schema/artifact/0.3.json"
     },
     "fileMatch": [
       "*.skopos.json",
-      "*.skopos.yaml"
+      "*.skopos.yaml",
+      "*.skopos.yml"
     ]
   },
   {
