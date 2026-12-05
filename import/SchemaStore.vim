@@ -3555,6 +3555,12 @@ export const schemata =
     ]
   },
   {
+    "url": "https://coffeejson.org/schema/1.0",
+    "description": "A coffee brewing recipe and coffee bean document (CoffeeJSON 1.x)",
+    "name": "CoffeeJSON",
+    "fileMatch": []
+  },
+  {
     "url": "https://www.schemastore.org/coffeelint.json",
     "description": "CoffeeLint configuration file",
     "name": "coffeelint.json",
@@ -4203,6 +4209,11 @@ export const schemata =
       "**/exchange-config/portal/catalogue-entry.yaml",
       "**/exchange-config/portal/catalogue-entry.yml"
     ]
+  },
+  {
+    "url": "https://velella.sh/ebb/schemas/lifecycle/1.0/declaration.schema.json",
+    "description": "Ebb Lifecycle Format maintainer declaration for software release and support milestones",
+    "name": "Ebb Lifecycle Declaration"
   },
   {
     "url": "https://www.schemastore.org/pm2-ecosystem.json",
@@ -5079,6 +5090,14 @@ export const schemata =
       "**/.gemini/settings.json",
       "**/gemini-cli/settings.json",
       "**/GeminiCli/settings.json"
+    ]
+  },
+  {
+    "url": "https://genogramai.com/schemas/genogram/v1.json",
+    "description": "Genogram JSON 1.0, the interchange format of Open Genogram Notation for family genograms. Documentation: https://genogramai.com/notation",
+    "name": "Genogram JSON",
+    "fileMatch": [
+      "*.genogram.json"
     ]
   },
   {
@@ -6855,6 +6874,22 @@ export const schemata =
     "url": "https://marco.melega.ai/schemas/marco-connect-config.v1.json",
     "description": "Public configuration fields for the MARCO Connect widget",
     "name": "MARCO Connect public configuration"
+  },
+  {
+    "url": "https://marco.melega.ai/schemas/marco-pay-payment-completed.v1.json",
+    "description": "Documented MARCO Pay v1 webhook event payload",
+    "name": "MARCO Pay v1 webhook event"
+  },
+  {
+    "url": "https://musicairegister.org/mard/0.2/schema.json",
+    "description": "MARD 0.2 bundle or single-work proof: a signed, dated declaration by a music rights holder on AI training and data mining of their works. Specification: https://musicairegister.org/mard/0.2/",
+    "name": "MARD (Music AI Rights Declaration)",
+    "versions": {
+      "0.2": "https://musicairegister.org/mard/0.2/schema.json"
+    },
+    "fileMatch": [
+      "*.mard.json"
+    ]
   },
   {
     "url": "https://ordu1453.github.io/mapcan/schema/v1.json",
@@ -11537,6 +11572,14 @@ export const schemata =
     "fileMatch": [
       "manifest.json",
       "*.webmanifest"
+    ]
+  },
+  {
+    "url": "https://raw.githubusercontent.com/failwyn/WebCondenser/main/schema/webcondenser.schema.json",
+    "description": "WebCondenser configuration file",
+    "name": "webcondenser.json",
+    "fileMatch": [
+      "webcondenser.json"
     ]
   },
   {
