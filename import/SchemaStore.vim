@@ -5043,6 +5043,14 @@ export const schemata =
     ]
   },
   {
+    "url": "https://www.schemastore.org/garage.json",
+    "description": "Garage S3-compatible object storage configuration file. Documentation: https://garagehq.deuxfleurs.fr/documentation/reference-manual/configuration/",
+    "name": "Garage",
+    "fileMatch": [
+      "garage.toml"
+    ]
+  },
+  {
     "url": "https://www.schemastore.org/gaspar-3.0.json",
     "description": "Configuration for Gaspar",
     "name": "Gaspar",
