@@ -2,8 +2,8 @@ vim9script
 export const schemata =
 [
   {
-    "url": "https://raw.githubusercontent.com/thanhtrieunguyen/ai-policy-kit/main/schema/v0.1/ai-policy.schema.json",
-    "description": "AI contribution policy configuration for software repositories (ai-policy-kit)",
+    "url": "https://www.schemastore.org/ai-policy.json",
+    "description": "AI contribution policy configuration for software repositories (declared, ai-policy-kit)",
     "name": "AI Policy",
     "fileMatch": [
       "ai-policy.yml",
@@ -628,7 +628,7 @@ export const schemata =
     ]
   },
   {
-    "url": "https://raw.githubusercontent.com/petrsx/aibench/main/schema/aibench.schema.json",
+    "url": "https://raw.githubusercontent.com/azxmod/aibench/main/schema/aibench.schema.json",
     "description": "aibench config (aibench.yaml): endpoint profiles and the prompt sets tested against them",
     "name": "aibench",
     "fileMatch": [
@@ -1540,6 +1540,86 @@ export const schemata =
     ]
   },
   {
+    "url": "https://raw.githubusercontent.com/srnakyo/lastro/main/packages/shared/schemas/config.schema.json",
+    "description": "Lastro project config: test levels, commands, conditions, each requirement type's flow and the gate",
+    "name": "Lastro config",
+    "fileMatch": [
+      "**/.lastro/lastro.yml"
+    ]
+  },
+  {
+    "url": "https://raw.githubusercontent.com/srnakyo/lastro/main/packages/shared/schemas/decision.schema.json",
+    "description": "A decision exported by Lastro",
+    "name": "Lastro decision",
+    "fileMatch": [
+      "**/.lastro/decisions/DEC-*.yml"
+    ]
+  },
+  {
+    "url": "https://raw.githubusercontent.com/srnakyo/lastro/main/packages/shared/schemas/design.schema.json",
+    "description": "The design system exported by Lastro",
+    "name": "Lastro design",
+    "fileMatch": [
+      "**/.lastro/design.yml"
+    ]
+  },
+  {
+    "url": "https://raw.githubusercontent.com/srnakyo/lastro/main/packages/shared/schemas/diagram.schema.json",
+    "description": "A diagram exported by Lastro",
+    "name": "Lastro diagram",
+    "fileMatch": [
+      "**/.lastro/diagrams/*.yml"
+    ]
+  },
+  {
+    "url": "https://raw.githubusercontent.com/srnakyo/lastro/main/packages/shared/schemas/glossary.schema.json",
+    "description": "The glossary exported by Lastro",
+    "name": "Lastro glossary",
+    "fileMatch": [
+      "**/.lastro/glossary.yml"
+    ]
+  },
+  {
+    "url": "https://raw.githubusercontent.com/srnakyo/lastro/main/packages/shared/schemas/incident.schema.json",
+    "description": "An incident exported by Lastro",
+    "name": "Lastro incident",
+    "fileMatch": [
+      "**/.lastro/incidents/INC-*.yml"
+    ]
+  },
+  {
+    "url": "https://raw.githubusercontent.com/srnakyo/lastro/main/packages/shared/schemas/package.schema.json",
+    "description": "A package of requirements exported by Lastro",
+    "name": "Lastro package",
+    "fileMatch": [
+      "**/.lastro/packages/PKG-*.yml"
+    ]
+  },
+  {
+    "url": "https://raw.githubusercontent.com/srnakyo/lastro/main/packages/shared/schemas/question.schema.json",
+    "description": "A question exported by Lastro",
+    "name": "Lastro question",
+    "fileMatch": [
+      "**/.lastro/questions/Q-*.yml"
+    ]
+  },
+  {
+    "url": "https://raw.githubusercontent.com/srnakyo/lastro/main/packages/shared/schemas/requirement.schema.json",
+    "description": "A requirement exported by Lastro, with its acceptance criteria and linked tests",
+    "name": "Lastro requirement",
+    "fileMatch": [
+      "**/.lastro/requirements/REQ-*.yml"
+    ]
+  },
+  {
+    "url": "https://raw.githubusercontent.com/srnakyo/lastro/main/packages/shared/schemas/source.schema.json",
+    "description": "A source document exported by Lastro",
+    "name": "Lastro source",
+    "fileMatch": [
+      "**/.lastro/sources/SRC-*.yml"
+    ]
+  },
+  {
     "url": "https://github.com/cmhughes/latexindent.pl/raw/main/documentation/latexindent-yaml-schema.json",
     "description": "Configuration file for latexindent",
     "name": "latexindent configuration",
@@ -2351,6 +2431,17 @@ export const schemata =
     },
     "fileMatch": [
       "*.causal.json"
+    ]
+  },
+  {
+    "url": "https://www.schemastore.org/cdxgen.json",
+    "description": "cdxgen CycloneDX SBOM generator project configuration file. Documentation: https://cdxgen.github.io/cdxgen/#/ADVANCED?id=configuration-files",
+    "name": "cdxgen",
+    "fileMatch": [
+      ".cdxgenrc",
+      ".cdxgen.json",
+      ".cdxgen.yml",
+      ".cdxgen.yaml"
     ]
   },
   {
@@ -6494,6 +6585,15 @@ export const schemata =
     ]
   },
   {
+    "url": "https://www.schemastore.org/krill.json",
+    "description": "Krill RPKI Certificate Authority configuration file. Documentation: https://krill.docs.nlnetlabs.nl/en/stable/config.html",
+    "name": "Krill",
+    "fileMatch": [
+      "krill.conf",
+      "krillta.conf"
+    ]
+  },
+  {
     "url": "https://raw.githubusercontent.com/DataDog/schema/main/datadog-ci/synthetics/test-config.schema.json",
     "description": "Datadog Continuous Testing Configuration file",
     "name": "Datadog Continuous Testing",
@@ -6889,11 +6989,12 @@ export const schemata =
     "name": "MARCO Pay v1 webhook event"
   },
   {
-    "url": "https://musicairegister.org/mard/0.2/schema.json",
-    "description": "MARD 0.2 bundle or single-work proof: a signed, dated declaration by a music rights holder on AI training and data mining of their works. Specification: https://musicairegister.org/mard/0.2/",
+    "url": "https://musicairegister.org/mard/0.3/schema.json",
+    "description": "MARD 0.2 or 0.3 bundle or single-work proof: a signed, dated declaration by a music rights holder on AI training and data mining of their works. Specification: https://musicairegister.org/mard/0.3/",
     "name": "MARD (Music AI Rights Declaration)",
     "versions": {
-      "0.2": "https://musicairegister.org/mard/0.2/schema.json"
+      "0.2": "https://musicairegister.org/mard/0.2/schema.json",
+      "0.3": "https://musicairegister.org/mard/0.3/schema.json"
     },
     "fileMatch": [
       "*.mard.json"
@@ -7971,9 +8072,11 @@ export const schemata =
     "name": "Open Data Contract Standard (ODCS)",
     "versions": {
       "v2.2.2": "https://github.com/bitol-io/open-data-contract-standard/blob/main/schema/odcs-json-schema-v2.2.2.json",
+      "v3.1.0": "https://github.com/bitol-io/open-data-contract-standard/blob/main/schema/odcs-json-schema-v3.1.0.json",
+      "v3.0.2": "https://github.com/bitol-io/open-data-contract-standard/blob/main/schema/odcs-json-schema-v3.0.2.json",
       "v3.0.0": "https://github.com/bitol-io/open-data-contract-standard/blob/main/schema/odcs-json-schema-v3.0.0.json",
       "v3.0.1": "https://github.com/bitol-io/open-data-contract-standard/blob/main/schema/odcs-json-schema-v3.0.1.json",
-      "v3.0.2": "https://github.com/bitol-io/open-data-contract-standard/blob/main/schema/odcs-json-schema-v3.0.2.json"
+      "v3.2.0": "https://github.com/bitol-io/open-data-contract-standard/blob/main/schema/odcs-json-schema-v3.2.0.json"
     },
     "fileMatch": [
       "*.odcs.yaml",
@@ -7985,11 +8088,37 @@ export const schemata =
     "description": "Open Data Product Standard descriptor file, from the Bitol project at The Linux Foundation",
     "name": "Open Data Product Standard (ODPS)",
     "versions": {
-      "v0.9.0": "https://github.com/bitol-io/open-data-product-standard/blob/main/schema/odps-json-schema-v0.9.0.json"
+      "v0.9.0": "https://github.com/bitol-io/open-data-product-standard/blob/main/schema/odps-json-schema-v0.9.0.json",
+      "v1.1.0": "https://github.com/bitol-io/open-data-product-standard/blob/main/schema/odps-json-schema-v1.1.0.json",
+      "v1.0.0": "https://github.com/bitol-io/open-data-product-standard/blob/main/schema/odps-json-schema-v1.0.0.json"
     },
     "fileMatch": [
       "*.odps.yaml",
       "*.odps.yml"
+    ]
+  },
+  {
+    "url": "https://raw.githubusercontent.com/bitol-io/open-observability-results-standard/main/schema/oors-json-schema-latest.json",
+    "description": "Open Observability Results Standard descriptor file, from the Bitol project at The Linux Foundation",
+    "name": "Open Observability Results Standard (OORS)",
+    "versions": {
+      "v0.8.1": "https://github.com/bitol-io/open-observability-results-standard/blob/main/schema/oors-json-schema-v0.8.1.json"
+    },
+    "fileMatch": [
+      "*.oors.yaml",
+      "*.oors.yml"
+    ]
+  },
+  {
+    "url": "https://raw.githubusercontent.com/bitol-io/open-maturity-model-standard/main/schema/omms-json-schema-latest.json",
+    "description": "Open Maturity Model Standard descriptor file, from the Bitol project at The Linux Foundation",
+    "name": "Open Maturity Model Standard (OMMS)",
+    "versions": {
+      "v0.2.2": "https://github.com/bitol-io/open-maturity-model-standard/blob/main/schema/omms-json-schema-v0.2.2.json"
+    },
+    "fileMatch": [
+      "*.omms.yaml",
+      "*.omms.yml"
     ]
   },
   {
@@ -9393,6 +9522,14 @@ export const schemata =
       "*.roomodes",
       "custom_modes.yaml",
       "custom_modes.yml"
+    ]
+  },
+  {
+    "url": "https://www.schemastore.org/rotonda.json",
+    "description": "Rotonda BGP engine configuration file. Documentation: https://rotonda.docs.nlnetlabs.nl/en/stable/configuration.html",
+    "name": "Rotonda",
+    "fileMatch": [
+      "rotonda.conf"
     ]
   },
   {
@@ -11953,6 +12090,16 @@ export const schemata =
     ]
   },
   {
+    "url": "https://www.schemastore.org/nogon.json",
+    "description": "Nogon (formerly Hister) browsing history search engine configuration file. Documentation: https://nogon.eu/docs/configuration",
+    "name": "Nogon",
+    "fileMatch": [
+      "**/nogon/config.yml",
+      "**/hister/config.yml",
+      ".histerrc"
+    ]
+  },
+  {
     "url": "https://www.schemastore.org/now.json",
     "description": "ZEIT Now project configuration file",
     "name": "now",
@@ -12278,7 +12425,7 @@ export const schemata =
     ]
   },
   {
-    "url": "https://docs.gradle.com/downloads/gradle-enterprise-config-schema/gradle-enterprise-config-schema-17.json",
+    "url": "https://docs.gradle.com/downloads/gradle-enterprise-config-schema/gradle-enterprise-config-schema-18.json",
     "description": "Gradle Enterprise configuration",
     "name": "Gradle Enterprise",
     "versions": {
@@ -12289,6 +12436,7 @@ export const schemata =
       "15.0": "https://docs.gradle.com/downloads/gradle-enterprise-config-schema/gradle-enterprise-config-schema-15.json",
       "3.0": "https://docs.gradle.com/develocity/helm-admin/schema/gradle-enterprise-config-schema-3.json",
       "10.0": "https://docs.gradle.com/develocity/helm-admin/schema/gradle-enterprise-config-schema-10.json",
+      "18.0": "https://docs.gradle.com/downloads/gradle-enterprise-config-schema/gradle-enterprise-config-schema-18.json",
       "6.0": "https://docs.gradle.com/develocity/helm-admin/schema/gradle-enterprise-config-schema-6.json",
       "13.0": "https://docs.gradle.com/downloads/gradle-enterprise-config-schema/gradle-enterprise-config-schema-13.json",
       "1.0": "https://docs.gradle.com/develocity/helm-admin/schema/gradle-enterprise-config-schema-1.json",
@@ -15448,12 +15596,13 @@ export const schemata =
     ]
   },
   {
-    "url": "https://www.schemastore.org/cfgd-config-0.12.0.json",
+    "url": "https://www.schemastore.org/cfgd-config-0.12.1.json",
     "description": "cfgd root configuration file (cfgd.yaml)",
     "name": "cfgd Config",
     "versions": {
       "0.10.0": "https://www.schemastore.org/cfgd-config-0.10.0.json",
       "0.12.0": "https://www.schemastore.org/cfgd-config-0.12.0.json",
+      "0.12.1": "https://www.schemastore.org/cfgd-config-0.12.1.json",
       "0.5.0": "https://www.schemastore.org/cfgd-config-0.5.0.json",
       "0.11.0": "https://www.schemastore.org/cfgd-config-0.11.0.json"
     },
@@ -15463,12 +15612,13 @@ export const schemata =
     ]
   },
   {
-    "url": "https://www.schemastore.org/cfgd-module-0.12.0.json",
+    "url": "https://www.schemastore.org/cfgd-module-0.12.1.json",
     "description": "cfgd Module definition document",
     "name": "cfgd Module",
     "versions": {
       "0.10.0": "https://www.schemastore.org/cfgd-module-0.10.0.json",
       "0.12.0": "https://www.schemastore.org/cfgd-module-0.12.0.json",
+      "0.12.1": "https://www.schemastore.org/cfgd-module-0.12.1.json",
       "0.5.0": "https://www.schemastore.org/cfgd-module-0.5.0.json",
       "0.11.0": "https://www.schemastore.org/cfgd-module-0.11.0.json"
     },
@@ -15477,12 +15627,13 @@ export const schemata =
     ]
   },
   {
-    "url": "https://www.schemastore.org/cfgd-profile-0.12.0.json",
+    "url": "https://www.schemastore.org/cfgd-profile-0.12.1.json",
     "description": "cfgd Profile definition document",
     "name": "cfgd Profile",
     "versions": {
       "0.10.0": "https://www.schemastore.org/cfgd-profile-0.10.0.json",
       "0.12.0": "https://www.schemastore.org/cfgd-profile-0.12.0.json",
+      "0.12.1": "https://www.schemastore.org/cfgd-profile-0.12.1.json",
       "0.5.0": "https://www.schemastore.org/cfgd-profile-0.5.0.json",
       "0.11.0": "https://www.schemastore.org/cfgd-profile-0.11.0.json"
     },
@@ -15493,12 +15644,13 @@ export const schemata =
     ]
   },
   {
-    "url": "https://www.schemastore.org/cfgd-configsource-0.12.0.json",
+    "url": "https://www.schemastore.org/cfgd-configsource-0.12.1.json",
     "description": "cfgd multi-source configuration manifest (cfgd-source.yaml)",
     "name": "cfgd ConfigSource",
     "versions": {
       "0.10.0": "https://www.schemastore.org/cfgd-configsource-0.10.0.json",
       "0.12.0": "https://www.schemastore.org/cfgd-configsource-0.12.0.json",
+      "0.12.1": "https://www.schemastore.org/cfgd-configsource-0.12.1.json",
       "0.5.0": "https://www.schemastore.org/cfgd-configsource-0.5.0.json",
       "0.11.0": "https://www.schemastore.org/cfgd-configsource-0.11.0.json"
     },
