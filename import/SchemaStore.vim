@@ -10627,6 +10627,14 @@ export const schemata =
     ]
   },
   {
+    "url": "https://www.schemastore.org/tikner-code-marketplace.json",
+    "description": "Marketplace manifest (.tikner-plugin/marketplace.json) listing Tikner Code plugins",
+    "name": "Tikner Code Plugin Marketplace",
+    "fileMatch": [
+      "**/.tikner-plugin/marketplace.json"
+    ]
+  },
+  {
     "url": "https://schemas.wp.org/trunk/theme.json",
     "description": "WordPress block theme global settings and styles configuration file",
     "name": "theme.json",
