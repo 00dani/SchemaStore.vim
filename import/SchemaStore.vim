@@ -5142,6 +5142,14 @@ export const schemata =
     ]
   },
   {
+    "url": "https://www.schemastore.org/garnet.json",
+    "description": "Garnet cache-store server configuration file. Documentation: https://microsoft.github.io/garnet/docs/getting-started/configuration",
+    "name": "Garnet",
+    "fileMatch": [
+      "garnet.conf"
+    ]
+  },
+  {
     "url": "https://www.schemastore.org/gaspar-3.0.json",
     "description": "Configuration for Gaspar",
     "name": "Gaspar",
