@@ -15612,7 +15612,7 @@ export const schemata =
     ]
   },
   {
-    "url": "https://www.schemastore.org/cfgd-config-0.12.1.json",
+    "url": "https://www.schemastore.org/cfgd-config-0.13.0.json",
     "description": "cfgd root configuration file (cfgd.yaml)",
     "name": "cfgd Config",
     "versions": {
@@ -15620,7 +15620,8 @@ export const schemata =
       "0.12.0": "https://www.schemastore.org/cfgd-config-0.12.0.json",
       "0.12.1": "https://www.schemastore.org/cfgd-config-0.12.1.json",
       "0.5.0": "https://www.schemastore.org/cfgd-config-0.5.0.json",
-      "0.11.0": "https://www.schemastore.org/cfgd-config-0.11.0.json"
+      "0.11.0": "https://www.schemastore.org/cfgd-config-0.11.0.json",
+      "0.13.0": "https://www.schemastore.org/cfgd-config-0.13.0.json"
     },
     "fileMatch": [
       "cfgd.yaml",
@@ -15628,7 +15629,7 @@ export const schemata =
     ]
   },
   {
-    "url": "https://www.schemastore.org/cfgd-module-0.12.1.json",
+    "url": "https://www.schemastore.org/cfgd-module-0.13.0.json",
     "description": "cfgd Module definition document",
     "name": "cfgd Module",
     "versions": {
@@ -15636,14 +15637,15 @@ export const schemata =
       "0.12.0": "https://www.schemastore.org/cfgd-module-0.12.0.json",
       "0.12.1": "https://www.schemastore.org/cfgd-module-0.12.1.json",
       "0.5.0": "https://www.schemastore.org/cfgd-module-0.5.0.json",
-      "0.11.0": "https://www.schemastore.org/cfgd-module-0.11.0.json"
+      "0.11.0": "https://www.schemastore.org/cfgd-module-0.11.0.json",
+      "0.13.0": "https://www.schemastore.org/cfgd-module-0.13.0.json"
     },
     "fileMatch": [
       "**/modules/*/module.yaml"
     ]
   },
   {
-    "url": "https://www.schemastore.org/cfgd-profile-0.12.1.json",
+    "url": "https://www.schemastore.org/cfgd-profile-0.13.0.json",
     "description": "cfgd Profile definition document",
     "name": "cfgd Profile",
     "versions": {
@@ -15651,7 +15653,8 @@ export const schemata =
       "0.12.0": "https://www.schemastore.org/cfgd-profile-0.12.0.json",
       "0.12.1": "https://www.schemastore.org/cfgd-profile-0.12.1.json",
       "0.5.0": "https://www.schemastore.org/cfgd-profile-0.5.0.json",
-      "0.11.0": "https://www.schemastore.org/cfgd-profile-0.11.0.json"
+      "0.11.0": "https://www.schemastore.org/cfgd-profile-0.11.0.json",
+      "0.13.0": "https://www.schemastore.org/cfgd-profile-0.13.0.json"
     },
     "fileMatch": [
       "**/profiles/*/profile.yaml",
@@ -15660,7 +15663,7 @@ export const schemata =
     ]
   },
   {
-    "url": "https://www.schemastore.org/cfgd-configsource-0.12.1.json",
+    "url": "https://www.schemastore.org/cfgd-configsource-0.13.0.json",
     "description": "cfgd multi-source configuration manifest (cfgd-source.yaml)",
     "name": "cfgd ConfigSource",
     "versions": {
@@ -15668,7 +15671,8 @@ export const schemata =
       "0.12.0": "https://www.schemastore.org/cfgd-configsource-0.12.0.json",
       "0.12.1": "https://www.schemastore.org/cfgd-configsource-0.12.1.json",
       "0.5.0": "https://www.schemastore.org/cfgd-configsource-0.5.0.json",
-      "0.11.0": "https://www.schemastore.org/cfgd-configsource-0.11.0.json"
+      "0.11.0": "https://www.schemastore.org/cfgd-configsource-0.11.0.json",
+      "0.13.0": "https://www.schemastore.org/cfgd-configsource-0.13.0.json"
     },
     "fileMatch": [
       "cfgd-source.yaml",
