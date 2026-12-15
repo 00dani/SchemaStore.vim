@@ -5991,6 +5991,14 @@ export const schemata =
     ]
   },
   {
+    "url": "https://raw.githubusercontent.com/bakissalabs/i18n-gates/main/schema/i18n-gates.schema.json",
+    "description": "i18n-gates configuration file: translation, constants and accessibility checks",
+    "name": "i18n-gates",
+    "fileMatch": [
+      "i18n-gates.toml"
+    ]
+  },
+  {
     "url": "https://raw.githubusercontent.com/IBM/zopeneditor-about/main/zapp/zapp-schema-1.12.0.json",
     "description": "IBM Z APPlication configuration file for IBM zDevOps development tools such as Z Open Editor",
     "name": "IBM Zapp document",
@@ -6822,6 +6830,22 @@ export const schemata =
     "name": "Liferay client-extension.yaml",
     "fileMatch": [
       "client-extension.yaml"
+    ]
+  },
+  {
+    "url": "https://raw.githubusercontent.com/lightdash/lightdash/main/packages/common/src/schemas/json/chart-as-code-1.0.json",
+    "description": "Lightdash chart as code",
+    "name": "Lightdash chart",
+    "fileMatch": [
+      "**/lightdash/charts/*.yml"
+    ]
+  },
+  {
+    "url": "https://raw.githubusercontent.com/lightdash/lightdash/main/packages/common/src/schemas/json/dashboard-as-code-1.0.json",
+    "description": "Lightdash dashboard as code",
+    "name": "Lightdash dashboard",
+    "fileMatch": [
+      "**/lightdash/dashboards/*.yml"
     ]
   },
   {
@@ -8538,6 +8562,14 @@ export const schemata =
     ]
   },
   {
+    "url": "https://raw.githubusercontent.com/abhinav077/pairrun/main/schema/pairrun.schema.json",
+    "description": "pairrun configuration file, for performance checks on pull requests",
+    "name": "pairrun",
+    "fileMatch": [
+      "pairrun.yml"
+    ]
+  },
+  {
     "url": "https://www.schemastore.org/pdm.json",
     "description": "A modern Python package and dependency manager supporting the latest PEP standard (pdm.toml config file)",
     "name": "PDM",
@@ -9759,6 +9791,14 @@ export const schemata =
     "name": "Secure SDLC Evidence Bundle",
     "fileMatch": [
       "**/*.evidence-bundle.json"
+    ]
+  },
+  {
+    "url": "https://seedkit.org/seedkit.schema.json",
+    "description": "SeedKit configuration for generating relational test data",
+    "name": "SeedKit",
+    "fileMatch": [
+      "seedkit.toml"
     ]
   },
   {
