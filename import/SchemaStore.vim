@@ -15,6 +15,15 @@ export const schemata =
     ]
   },
   {
+    "url": "https://raw.githubusercontent.com/Autotouch-AI/autotouch-go/main/schema/autotouch.schema.json",
+    "description": "Configuration file for the Autotouch AI CLI, SDKs, and developer integrations",
+    "name": "Autotouch",
+    "fileMatch": [
+      "autotouch.json",
+      ".autotouch.json"
+    ]
+  },
+  {
     "url": "https://cerclique.github.io/wirdigen/wirdigen.schema.json",
     "description": "Wirdigen protocol description, generated into a Wireshark Lua dissector",
     "name": "Wirdigen Protocol Description",
@@ -4247,6 +4256,15 @@ export const schemata =
     "fileMatch": [
       ".dust.toml",
       "**/.config/dust/config.toml"
+    ]
+  },
+  {
+    "url": "https://www.schemastore.org/dutctl.json",
+    "description": "dutctl device-under-test agent (dutagent) configuration file. Documentation: https://github.com/BlindspotSoftware/dutctl/blob/main/docs/dutagent-config.md",
+    "name": "dutctl",
+    "fileMatch": [
+      "dutctl.yaml",
+      "dutctl.yml"
     ]
   },
   {
