@@ -295,6 +295,16 @@ export const schemata =
     ]
   },
   {
+    "url": "https://cdn.jsdelivr.net/npm/apiward/schema/config-v1.json",
+    "description": "Apiward API contract validator project configuration",
+    "name": "Apiward",
+    "fileMatch": [
+      ".apiward.yaml",
+      ".apiward.yml",
+      ".apiward.json"
+    ]
+  },
+  {
     "url": "https://www.schemastore.org/accelerator.json",
     "description": "Application Accelerator for VMware Tanzu",
     "name": "Application Accelerator",
@@ -409,7 +419,8 @@ export const schemata =
     "description": "Aerleon policy file",
     "name": "Aerleon Policy",
     "fileMatch": [
-      "**/policies/**/*.yaml"
+      "**/policies/pol/*.yaml",
+      "**/policies/includes/*.yaml"
     ]
   },
   {
@@ -449,7 +460,7 @@ export const schemata =
     ]
   },
   {
-    "url": "https://www.schemastore.org/aiproj-1.12.json",
+    "url": "https://www.schemastore.org/aiproj-1.13.json",
     "description": "Settings for project analysis by the Application Inspector",
     "name": ".aiproj.json",
     "versions": {
@@ -462,6 +473,7 @@ export const schemata =
       "1.7": "https://www.schemastore.org/aiproj-1.7.json",
       "1.8": "https://www.schemastore.org/aiproj-1.8.json",
       "1.9": "https://www.schemastore.org/aiproj-1.9.json",
+      "1.13": "https://www.schemastore.org/aiproj-1.13.json",
       "1.10": "https://www.schemastore.org/aiproj-1.10.json",
       "1.12": "https://www.schemastore.org/aiproj-1.12.json",
       "1.11": "https://www.schemastore.org/aiproj-1.11.json",
@@ -1036,13 +1048,14 @@ export const schemata =
     "fileMatch": []
   },
   {
-    "url": "https://www.schemastore.org/aurora-2.0.json",
+    "url": "https://www.schemastore.org/aurora-3.0.json",
     "description": "Yaml for Aurora Agile Meta-Framework",
     "name": "Aurora Agile Meta-Framework",
     "versions": {
       "1.1": "https://www.schemastore.org/aurora-1.1.json",
       "1.2": "https://www.schemastore.org/aurora-1.2.json",
       "1.3": "https://www.schemastore.org/aurora-1.3.json",
+      "3.0": "https://www.schemastore.org/aurora-3.0.json",
       "2.0": "https://www.schemastore.org/aurora-2.0.json",
       "1.0": "https://www.schemastore.org/aurora-1.0.json"
     },
@@ -2468,6 +2481,15 @@ export const schemata =
     "name": "Charmcraft",
     "fileMatch": [
       "charmcraft.yaml"
+    ]
+  },
+  {
+    "url": "https://raw.githubusercontent.com/SeedMachines/charter-package-format/main/charter-package-format-1.0.schema.json",
+    "description": "Charter Package Format 1.0: a sealed, versioned document stating an autonomous machine's operating limits, authorizations and records",
+    "name": "Charter Package",
+    "fileMatch": [
+      "*.charter.json",
+      "CHARTER-*.json"
     ]
   },
   {
@@ -5111,6 +5133,15 @@ export const schemata =
     ]
   },
   {
+    "url": "https://raw.githubusercontent.com/stackrox/kube-linter/main/schemas/kube-lint-config.json",
+    "description": "KubeLinter configuration file",
+    "name": "KubeLinter configuration",
+    "fileMatch": [
+      ".kube-linter.yaml",
+      ".kube-linter.yml"
+    ]
+  },
+  {
     "url": "https://www.schemastore.org/function.json",
     "description": "Azure Functions function.json files",
     "name": "function.json",
@@ -5665,6 +5696,18 @@ export const schemata =
     "name": "gollama",
     "fileMatch": [
       "**/gollama/config.json"
+    ]
+  },
+  {
+    "url": "https://pixel365.github.io/gondon/schemas/gondon.schema.json",
+    "description": "Configuration for GONDON, a tool for running AI coding agents in isolated, reproducible Docker environments",
+    "name": "GONDON",
+    "fileMatch": [
+      ".gondon.yaml",
+      ".gondon.yml",
+      ".gondon.*.yaml",
+      ".gondon.*.yml",
+      "**/gondon/config.yaml"
     ]
   },
   {
@@ -8121,12 +8164,12 @@ export const schemata =
     "description": "Open Data Contract Standard contract file, from the Bitol project at The Linux Foundation",
     "name": "Open Data Contract Standard (ODCS)",
     "versions": {
-      "v2.2.2": "https://github.com/bitol-io/open-data-contract-standard/blob/main/schema/odcs-json-schema-v2.2.2.json",
-      "v3.1.0": "https://github.com/bitol-io/open-data-contract-standard/blob/main/schema/odcs-json-schema-v3.1.0.json",
-      "v3.0.2": "https://github.com/bitol-io/open-data-contract-standard/blob/main/schema/odcs-json-schema-v3.0.2.json",
-      "v3.0.0": "https://github.com/bitol-io/open-data-contract-standard/blob/main/schema/odcs-json-schema-v3.0.0.json",
-      "v3.0.1": "https://github.com/bitol-io/open-data-contract-standard/blob/main/schema/odcs-json-schema-v3.0.1.json",
-      "v3.2.0": "https://github.com/bitol-io/open-data-contract-standard/blob/main/schema/odcs-json-schema-v3.2.0.json"
+      "v2.2.2": "https://raw.githubusercontent.com/bitol-io/open-data-contract-standard/main/schema/odcs-json-schema-v2.2.2.json",
+      "v3.1.0": "https://raw.githubusercontent.com/bitol-io/open-data-contract-standard/main/schema/odcs-json-schema-v3.1.0.json",
+      "v3.0.2": "https://raw.githubusercontent.com/bitol-io/open-data-contract-standard/main/schema/odcs-json-schema-v3.0.2.json",
+      "v3.0.0": "https://raw.githubusercontent.com/bitol-io/open-data-contract-standard/main/schema/odcs-json-schema-v3.0.0.json",
+      "v3.0.1": "https://raw.githubusercontent.com/bitol-io/open-data-contract-standard/main/schema/odcs-json-schema-v3.0.1.json",
+      "v3.2.0": "https://raw.githubusercontent.com/bitol-io/open-data-contract-standard/main/schema/odcs-json-schema-v3.2.0.json"
     },
     "fileMatch": [
       "*.odcs.yaml",
@@ -8138,9 +8181,9 @@ export const schemata =
     "description": "Open Data Product Standard descriptor file, from the Bitol project at The Linux Foundation",
     "name": "Open Data Product Standard (ODPS)",
     "versions": {
-      "v0.9.0": "https://github.com/bitol-io/open-data-product-standard/blob/main/schema/odps-json-schema-v0.9.0.json",
-      "v1.1.0": "https://github.com/bitol-io/open-data-product-standard/blob/main/schema/odps-json-schema-v1.1.0.json",
-      "v1.0.0": "https://github.com/bitol-io/open-data-product-standard/blob/main/schema/odps-json-schema-v1.0.0.json"
+      "v0.9.0": "https://raw.githubusercontent.com/bitol-io/open-data-product-standard/main/schema/odps-json-schema-v0.9.0.json",
+      "v1.1.0": "https://raw.githubusercontent.com/bitol-io/open-data-product-standard/main/schema/odps-json-schema-v1.1.0.json",
+      "v1.0.0": "https://raw.githubusercontent.com/bitol-io/open-data-product-standard/main/schema/odps-json-schema-v1.0.0.json"
     },
     "fileMatch": [
       "*.odps.yaml",
@@ -8152,7 +8195,7 @@ export const schemata =
     "description": "Open Observability Results Standard descriptor file, from the Bitol project at The Linux Foundation",
     "name": "Open Observability Results Standard (OORS)",
     "versions": {
-      "v0.8.1": "https://github.com/bitol-io/open-observability-results-standard/blob/main/schema/oors-json-schema-v0.8.1.json"
+      "v0.8.1": "https://raw.githubusercontent.com/bitol-io/open-observability-results-standard/main/schema/oors-json-schema-v0.8.1.json"
     },
     "fileMatch": [
       "*.oors.yaml",
@@ -8164,7 +8207,7 @@ export const schemata =
     "description": "Open Maturity Model Standard descriptor file, from the Bitol project at The Linux Foundation",
     "name": "Open Maturity Model Standard (OMMS)",
     "versions": {
-      "v0.2.2": "https://github.com/bitol-io/open-maturity-model-standard/blob/main/schema/omms-json-schema-v0.2.2.json"
+      "v0.2.2": "https://raw.githubusercontent.com/bitol-io/open-maturity-model-standard/main/schema/omms-json-schema-v0.2.2.json"
     },
     "fileMatch": [
       "*.omms.yaml",
@@ -8967,6 +9010,14 @@ export const schemata =
     ]
   },
   {
+    "url": "https://raw.githubusercontent.com/F1bonacc1/process-compose/refs/heads/main/schemas/process-compose-schema.json",
+    "description": "process-compose configuration file",
+    "name": "process-compose.yaml",
+    "fileMatch": [
+      "process-compose.yaml"
+    ]
+  },
+  {
     "url": "https://www.schemastore.org/project.json",
     "description": "ASP.NET vNext project configuration file",
     "name": "project.json",
@@ -9072,6 +9123,14 @@ export const schemata =
     ]
   },
   {
+    "url": "https://schema.promptgate.dev/config.json",
+    "description": "PromptGate AI gateway configuration file",
+    "name": "PromptGate",
+    "fileMatch": [
+      "promptgate.yaml"
+    ]
+  },
+  {
     "url": "https://www.schemastore.org/promtail.json",
     "description": "An agent which ships the contents of local logs to a private Grafana Loki instance or Grafana Cloud",
     "name": "Promtail",
@@ -9096,6 +9155,15 @@ export const schemata =
     "name": "publiccode.yml",
     "fileMatch": [
       "publiccode.yml"
+    ]
+  },
+  {
+    "url": "https://pubsign.org/schemas/pubsign-v1.json",
+    "description": "DNS-anchored cryptographic JWKS and discovery document served at /.well-known/pubsign (IETF draft-heggie-pubsign)",
+    "name": "Public Sign (_pubsign) Discovery Document",
+    "fileMatch": [
+      "**/.well-known/pubsign",
+      "**/.well-known/pubsign.json"
     ]
   },
   {
@@ -10744,6 +10812,14 @@ export const schemata =
     "fileMatch": [
       "tombi.toml",
       "**/tombi/config.toml"
+    ]
+  },
+  {
+    "url": "https://gitlab.wikimedia.org/repos/cloud/toolforge/components-api/-/raw/main/openapi/tool-config-schema.json",
+    "description": "Wikimedia Toolforge tool configuration file, to configure and deploy jobs and web services",
+    "name": "Toolforge",
+    "fileMatch": [
+      "toolforge.yaml"
     ]
   },
   {
@@ -12897,8 +12973,10 @@ export const schemata =
     "description": "fulibWorkflows",
     "name": "fulibWorkflows",
     "fileMatch": [
-      "*.es.yaml",
-      "*.es.yml"
+      "**/src/gen/resources/**/*.es.yaml",
+      "**/src/gen/resources/**/*.es.yml",
+      "**/src/main/resources/examples/*.es.yaml",
+      "**/src/main/resources/examples/*.es.yml"
     ]
   },
   {
@@ -15361,7 +15439,7 @@ export const schemata =
     ]
   },
   {
-    "url": "https://raw.githubusercontent.com/Mearman/agent-permissions/main/agent-permissions.schema.json",
+    "url": "https://raw.githubusercontent.com/ExaDev/agent-permissions/main/agent-permissions.schema.json",
     "description": "Cross-agent permission policy for AI coding agents",
     "name": "Agent Permission Policy",
     "fileMatch": [
@@ -15804,13 +15882,13 @@ export const schemata =
     ]
   },
   {
-    "url": "https://github.com/vidispine/hull/blob/main/hull/values.schema.json",
+    "url": "https://github.com/vidispine/hull/raw/main/hull/values.schema.json",
     "description": "Configuration options for HULL based Helm charts",
     "name": "HULL - Helm Uniform Layer Library",
     "versions": {
-      "1.36": "https://github.com/vidispine/hull/blob/release-1.36/hull/values.schema.json",
-      "1.34": "https://github.com/vidispine/hull/blob/release-1.34/hull/values.schema.json",
-      "1.35": "https://github.com/vidispine/hull/blob/release-1.35/hull/values.schema.json"
+      "1.36": "https://github.com/vidispine/hull/raw/release-1.36/hull/values.schema.json",
+      "1.34": "https://github.com/vidispine/hull/raw/release-1.34/hull/values.schema.json",
+      "1.35": "https://github.com/vidispine/hull/raw/release-1.35/hull/values.schema.json"
     }
   },
   {
@@ -15908,6 +15986,12 @@ export const schemata =
     "url": "https://www.schemastore.org/allstar-scorecard.json",
     "description": "Allstar Scorecard policy configuration",
     "name": "Allstar Scorecard",
+    "fileMatch": []
+  },
+  {
+    "url": "https://www.schemastore.org/allstar-secret-scanning.json",
+    "description": "Allstar secret scanning policy configuration",
+    "name": "Allstar Secret Scanning",
     "fileMatch": []
   },
   {
