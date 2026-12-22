@@ -1799,6 +1799,15 @@ export const schemata =
     ]
   },
   {
+    "url": "https://www.schemastore.org/freight-ai-governance.json",
+    "description": "Strong Tower Consulting 12-Factor Freight AI Governance and TMS data-readiness profile (https://strongtoweronline.com/calculators/freight-ai-governance-scorecard)",
+    "name": "Freight AI Governance Assessment",
+    "fileMatch": [
+      "freight-ai-governance.json",
+      "*.freight-ai-governance.json"
+    ]
+  },
+  {
     "url": "https://raw.githubusercontent.com/jfrog/frogbot/master/schema/frogbot-schema.json",
     "description": "The Frogbot configuration required to scan Git repositories",
     "name": "Frogbot Config",
@@ -13220,12 +13229,13 @@ export const schemata =
     "name": "GeoJSON.json latest"
   },
   {
-    "url": "https://www.schemastore.org/clang-format-21.x.json",
+    "url": "https://www.schemastore.org/clang-format-23.x.json",
     "description": "yaml clang-format config",
     "name": "clang-format (.clang-format)",
     "versions": {
       "21.x": "https://www.schemastore.org/clang-format-21.x.json",
-      "18.x": "https://www.schemastore.org/clang-format-18.x.json"
+      "18.x": "https://www.schemastore.org/clang-format-18.x.json",
+      "23.x": "https://www.schemastore.org/clang-format-23.x.json"
     },
     "fileMatch": [
       ".clang-format"
