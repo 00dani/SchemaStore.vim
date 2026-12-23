@@ -2,6 +2,14 @@ vim9script
 export const schemata =
 [
   {
+    "url": "https://sicolistudios.com/format/schema/bgcf-v2.schema.json",
+    "description": "A designed machine: triangle geometry, materials, per-part transforms and components declaring what each part physically is",
+    "name": "Battlegrounds Creation Format (BGCF)",
+    "fileMatch": [
+      "*.bgcf.json"
+    ]
+  },
+  {
     "url": "https://www.schemastore.org/ai-policy.json",
     "description": "AI contribution policy configuration for software repositories (declared, ai-policy-kit)",
     "name": "AI Policy",
@@ -2592,9 +2600,14 @@ export const schemata =
     ]
   },
   {
-    "url": "https://raw.githubusercontent.com/reasoning-formats/reasoning-formats/main/crf/schema/crf-schema.json",
+    "url": "https://raw.githubusercontent.com/reasoning-formats/reasoning-formats/v0.4.0/crf/schema/crf-schema.json",
     "description": "Organizational context as a graph of entities - organizations, systems, policies, facts, capabilities - that decision records reference and are validated against",
     "name": "Context Reasoning Format (CRF)",
+    "versions": {
+      "0.4.0": "https://raw.githubusercontent.com/reasoning-formats/reasoning-formats/v0.4.0/crf/schema/crf-schema.json",
+      "0.3.0": "https://raw.githubusercontent.com/reasoning-formats/reasoning-formats/v0.3.0/crf/schema/crf-schema.json",
+      "0.3.1": "https://raw.githubusercontent.com/reasoning-formats/reasoning-formats/v0.3.1/crf/schema/crf-schema.json"
+    },
     "fileMatch": [
       "*.crf.yaml",
       "*.crf.yml",
@@ -2981,9 +2994,14 @@ export const schemata =
     ]
   },
   {
-    "url": "https://raw.githubusercontent.com/reasoning-formats/reasoning-formats/main/drf/schema/drf-schema.json",
+    "url": "https://raw.githubusercontent.com/reasoning-formats/reasoning-formats/v0.4.0/drf/schema/drf-schema.json",
     "description": "Decision record capturing the reasoning behind a decision - constraints, objectives, assumptions, tensions and synthesis - as structured, validatable fields",
     "name": "Decision Reasoning Format (DRF)",
+    "versions": {
+      "0.4.0": "https://raw.githubusercontent.com/reasoning-formats/reasoning-formats/v0.4.0/drf/schema/drf-schema.json",
+      "0.3.0": "https://raw.githubusercontent.com/reasoning-formats/reasoning-formats/v0.3.0/drf/schema/drf-schema.json",
+      "0.3.1": "https://raw.githubusercontent.com/reasoning-formats/reasoning-formats/v0.3.1/drf/schema/drf-schema.json"
+    },
     "fileMatch": [
       "*.drf.yaml",
       "*.drf.yml",
@@ -3085,6 +3103,14 @@ export const schemata =
     "name": "devconcurrent",
     "fileMatch": [
       "**/devconcurrent/config.toml"
+    ]
+  },
+  {
+    "url": "https://devenv.sh/devenv.schema.json",
+    "description": "devenv.yaml configuration for devenv, declarative and reproducible developer environments using Nix",
+    "name": "devenv",
+    "fileMatch": [
+      "devenv.yaml"
     ]
   },
   {
@@ -3761,6 +3787,15 @@ export const schemata =
     ]
   },
   {
+    "url": "https://raw.githubusercontent.com/ThomasFaivre/crontab-lint/main/config/crontab-lint.schema.json",
+    "description": "crontab-lint configuration file",
+    "name": "crontab-lint",
+    "fileMatch": [
+      "crontab-lint.toml",
+      ".crontab-lint.toml"
+    ]
+  },
+  {
     "url": "https://crossly.net/schemas/automation-recipe-v1.json",
     "description": "A portable Crossly (crossly.net) automation rule for resellers: trigger, conditions and actions across marketplaces",
     "name": "Crossly automation recipe",
@@ -4403,7 +4438,7 @@ export const schemata =
     ]
   },
   {
-    "url": "https://enterprisecontract.dev/enterprise-contract-controller/schema/policy_spec.json",
+    "url": "https://enterprise-contract.github.io/enterprise-contract-controller/schema/policy_spec.json",
     "description": "Policy file for use with Enterprise Contract",
     "name": "Enterprise Contract Policy Spec"
   },
@@ -4960,6 +4995,17 @@ export const schemata =
     ]
   },
   {
+    "url": "https://www.schemastore.org/flashjson.json",
+    "description": "FlashJson documents and configs (JSON superset: typed values, directives, .jsonbin). Spec: https://flashjson.mintlify.site",
+    "name": "FlashJson",
+    "fileMatch": [
+      "flashjson.json",
+      ".flashjsonrc.json",
+      "flashjson.schema.json",
+      "*.flashjson.json"
+    ]
+  },
+  {
     "url": "https://www.schemastore.org/flatpak-manifest.json",
     "description": "flatpak-builder manifest files",
     "name": "Flatpak Builder Manifest",
@@ -5473,9 +5519,7 @@ export const schemata =
       "**/.github/workflows/*.yml",
       "**/.github/workflows/*.yaml",
       "**/.gitea/workflows/*.yml",
-      "**/.gitea/workflows/*.yaml",
-      "**/.forgejo/workflows/*.yml",
-      "**/.forgejo/workflows/*.yaml"
+      "**/.gitea/workflows/*.yaml"
     ]
   },
   {
@@ -7913,6 +7957,14 @@ export const schemata =
     ]
   },
   {
+    "url": "https://www.schemastore.org/obsidian-base.json",
+    "description": "Obsidian Bases view, filter, and formula definitions",
+    "name": "Obsidian Bases",
+    "fileMatch": [
+      "*.base"
+    ]
+  },
+  {
     "url": "https://www.schemastore.org/ocelot.json",
     "description": "the Ocelot Api Gateway",
     "name": "ocelot.json",
@@ -9386,6 +9438,14 @@ export const schemata =
     ]
   },
   {
+    "url": "https://rechnungsklar.de/schemas/invoice/v1.json",
+    "description": "Invoice file for import into RechnungsKlar",
+    "name": "RechnungsKlar Rechnung",
+    "fileMatch": [
+      "*.rechnungsklar.json"
+    ]
+  },
+  {
     "url": "https://raw.githubusercontent.com/Cog-Creators/Red-DiscordBot/V3/develop/schema/red_cog.schema.json",
     "description": "Red-DiscordBot Cog metadata file",
     "name": "Red-DiscordBot Cog",
@@ -9513,6 +9573,14 @@ export const schemata =
     "name": "*.resjson",
     "fileMatch": [
       "*.resjson"
+    ]
+  },
+  {
+    "url": "https://raw.githubusercontent.com/slotaudit/open-rtp-spec/main/schema/rtp-disclosure.schema.json",
+    "description": "RTP disclosure file of a licensed online casino, served at /.well-known/rtp-disclosure.json (draft 0.1)",
+    "name": "RTP disclosure (open-rtp-spec)",
+    "fileMatch": [
+      "**/.well-known/rtp-disclosure.json"
     ]
   },
   {
@@ -13857,7 +13925,7 @@ export const schemata =
     ]
   },
   {
-    "url": "https://rivet.gg/rivet.schema.json",
+    "url": "https://raw.githubusercontent.com/rivet-dev/rivet/v2.3.10/website/public/rivet.schema.json",
     "description": "Legacy Rivet game configuration file",
     "name": "rivet.yaml (legacy)",
     "fileMatch": [
@@ -15758,7 +15826,7 @@ export const schemata =
     ]
   },
   {
-    "url": "https://www.schemastore.org/cfgd-config-0.13.0.json",
+    "url": "https://www.schemastore.org/cfgd-config-0.13.1.json",
     "description": "cfgd root configuration file (cfgd.yaml)",
     "name": "cfgd Config",
     "versions": {
@@ -15767,7 +15835,8 @@ export const schemata =
       "0.12.1": "https://www.schemastore.org/cfgd-config-0.12.1.json",
       "0.5.0": "https://www.schemastore.org/cfgd-config-0.5.0.json",
       "0.11.0": "https://www.schemastore.org/cfgd-config-0.11.0.json",
-      "0.13.0": "https://www.schemastore.org/cfgd-config-0.13.0.json"
+      "0.13.0": "https://www.schemastore.org/cfgd-config-0.13.0.json",
+      "0.13.1": "https://www.schemastore.org/cfgd-config-0.13.1.json"
     },
     "fileMatch": [
       "cfgd.yaml",
@@ -15775,7 +15844,7 @@ export const schemata =
     ]
   },
   {
-    "url": "https://www.schemastore.org/cfgd-module-0.13.0.json",
+    "url": "https://www.schemastore.org/cfgd-module-0.13.1.json",
     "description": "cfgd Module definition document",
     "name": "cfgd Module",
     "versions": {
@@ -15784,14 +15853,15 @@ export const schemata =
       "0.12.1": "https://www.schemastore.org/cfgd-module-0.12.1.json",
       "0.5.0": "https://www.schemastore.org/cfgd-module-0.5.0.json",
       "0.11.0": "https://www.schemastore.org/cfgd-module-0.11.0.json",
-      "0.13.0": "https://www.schemastore.org/cfgd-module-0.13.0.json"
+      "0.13.0": "https://www.schemastore.org/cfgd-module-0.13.0.json",
+      "0.13.1": "https://www.schemastore.org/cfgd-module-0.13.1.json"
     },
     "fileMatch": [
       "**/modules/*/module.yaml"
     ]
   },
   {
-    "url": "https://www.schemastore.org/cfgd-profile-0.13.0.json",
+    "url": "https://www.schemastore.org/cfgd-profile-0.13.1.json",
     "description": "cfgd Profile definition document",
     "name": "cfgd Profile",
     "versions": {
@@ -15800,7 +15870,8 @@ export const schemata =
       "0.12.1": "https://www.schemastore.org/cfgd-profile-0.12.1.json",
       "0.5.0": "https://www.schemastore.org/cfgd-profile-0.5.0.json",
       "0.11.0": "https://www.schemastore.org/cfgd-profile-0.11.0.json",
-      "0.13.0": "https://www.schemastore.org/cfgd-profile-0.13.0.json"
+      "0.13.0": "https://www.schemastore.org/cfgd-profile-0.13.0.json",
+      "0.13.1": "https://www.schemastore.org/cfgd-profile-0.13.1.json"
     },
     "fileMatch": [
       "**/profiles/*/profile.yaml",
@@ -15809,7 +15880,7 @@ export const schemata =
     ]
   },
   {
-    "url": "https://www.schemastore.org/cfgd-configsource-0.13.0.json",
+    "url": "https://www.schemastore.org/cfgd-configsource-0.13.1.json",
     "description": "cfgd multi-source configuration manifest (cfgd-source.yaml)",
     "name": "cfgd ConfigSource",
     "versions": {
@@ -15818,7 +15889,8 @@ export const schemata =
       "0.12.1": "https://www.schemastore.org/cfgd-configsource-0.12.1.json",
       "0.5.0": "https://www.schemastore.org/cfgd-configsource-0.5.0.json",
       "0.11.0": "https://www.schemastore.org/cfgd-configsource-0.11.0.json",
-      "0.13.0": "https://www.schemastore.org/cfgd-configsource-0.13.0.json"
+      "0.13.0": "https://www.schemastore.org/cfgd-configsource-0.13.0.json",
+      "0.13.1": "https://www.schemastore.org/cfgd-configsource-0.13.1.json"
     },
     "fileMatch": [
       "cfgd-source.yaml",
@@ -16191,6 +16263,24 @@ export const schemata =
     "fileMatch": [
       "creduent.json",
       "**/.well-known/creduent.json"
+    ]
+  },
+  {
+    "url": "https://www.schemastore.org/forgejo-action.json",
+    "description": "YAML Forgejo Actions",
+    "name": "Forgejo Action",
+    "fileMatch": [
+      "forgejo-action.yml",
+      "forgejo-action.yaml"
+    ]
+  },
+  {
+    "url": "https://www.schemastore.org/forgejo-workflow.json",
+    "description": "YAML Forgejo Workflow",
+    "name": "Forgejo Workflow",
+    "fileMatch": [
+      "**/.forgejo/workflows/*.yml",
+      "**/.forgejo/workflows/*.yaml"
     ]
   }
 ]
