@@ -952,6 +952,14 @@ export const schemata =
     ]
   },
   {
+    "url": "https://raw.githubusercontent.com/arduino/arduino-cli/master/internal/cli/configuration/configuration.schema.json",
+    "description": "Arduino CLI configuration file",
+    "name": "arduino-cli.yaml",
+    "fileMatch": [
+      "arduino-cli.yaml"
+    ]
+  },
+  {
     "url": "https://raw.githubusercontent.com/argoproj/argo-schema-generator/main/schema/argo_cd_kustomize_schema.json",
     "description": "Argo CD base resources",
     "name": "Argo CD"
@@ -7182,6 +7190,14 @@ export const schemata =
     ]
   },
   {
+    "url": "https://meta-bit.github.io/mconfig/schemas/mconfig-schema.meta.json",
+    "description": "mConfig schema file: keys, types, defaults and validation rules of an mConfig configuration",
+    "name": "mConfig schema",
+    "fileMatch": [
+      "*.mconfig-schema.json"
+    ]
+  },
+  {
     "url": "https://www.schemastore.org/micro.json",
     "description": "A micro editor config",
     "name": "A micro editor config",
@@ -8700,6 +8716,14 @@ export const schemata =
     ]
   },
   {
+    "url": "https://www.schemastore.org/periphery.json",
+    "description": "Configuration file for Periphery, a tool that finds unused code in Swift projects",
+    "name": "Periphery",
+    "fileMatch": [
+      ".periphery.yml"
+    ]
+  },
+  {
     "url": "https://www.schemastore.org/pgap_yaml_input_reader.json",
     "description": "NCBI Prokaryotic Genome Annotation Pipeline (PGAP) input metadata (submol) JSON/YAML configuration file",
     "name": "pgap_yaml_input_reader",
@@ -9709,6 +9733,14 @@ export const schemata =
     ]
   },
   {
+    "url": "https://exokern.github.io/robot-skill-spec/schema/robot_skill.schema.json",
+    "description": "Robot Skill Spec manifest: what a robot skill or driver needs, what it provides and how it was tested",
+    "name": "Robot Skill Spec",
+    "fileMatch": [
+      "robot_skill.yaml"
+    ]
+  },
+  {
     "url": "https://raw.githubusercontent.com/canonical/rockcraft/main/schema/rockcraft.json",
     "description": "Rockcraft project. Documentation: https://documentation.ubuntu.com/rockcraft/stable/",
     "name": "Rockcraft",
@@ -9733,6 +9765,14 @@ export const schemata =
     "name": "Rotonda",
     "fileMatch": [
       "rotonda.conf"
+    ]
+  },
+  {
+    "url": "https://www.schemastore.org/rovo-cli-mcp.json",
+    "description": "Model Context Protocol server configuration for Atlassian Rovo CLI",
+    "name": "Rovo CLI MCP",
+    "fileMatch": [
+      "**/.rovo/mcp.json"
     ]
   },
   {
@@ -16263,6 +16303,15 @@ export const schemata =
     "fileMatch": [
       "creduent.json",
       "**/.well-known/creduent.json"
+    ]
+  },
+  {
+    "url": "https://raw.githubusercontent.com/nagi-sql/nagi-sql/refs/heads/main/jsonschema/nagi.json",
+    "description": "nagi configuration file",
+    "name": "nagi",
+    "fileMatch": [
+      "nagi.toml",
+      ".nagi.toml"
     ]
   },
   {
