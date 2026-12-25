@@ -960,6 +960,15 @@ export const schemata =
     ]
   },
   {
+    "url": "https://www.schemastore.org/arduino-sketch.json",
+    "description": "Build profiles and default Arduino CLI flags for an Arduino sketch",
+    "name": "Arduino sketch project file",
+    "fileMatch": [
+      "sketch.yaml",
+      "sketch.yml"
+    ]
+  },
+  {
     "url": "https://raw.githubusercontent.com/argoproj/argo-schema-generator/main/schema/argo_cd_kustomize_schema.json",
     "description": "Argo CD base resources",
     "name": "Argo CD"
@@ -1725,6 +1734,14 @@ export const schemata =
     ]
   },
   {
+    "url": "https://raw.githubusercontent.com/fastfetch-cli/fastfetch/dev/doc/json_schema.json",
+    "description": "Configuration file for fastfetch, a system information tool",
+    "name": "fastfetch",
+    "fileMatch": [
+      "**/fastfetch/config.jsonc"
+    ]
+  },
+  {
     "url": "https://fatou.dev/fatou.schema.json",
     "description": "Configuration file for Fatou, a language server, formatter, and linter for Julia",
     "name": "Fatou",
@@ -1880,6 +1897,17 @@ export const schemata =
     "fileMatch": [
       "batect.yml",
       "batect-bundle.yml"
+    ]
+  },
+  {
+    "url": "https://gitlab.com/cascascade/bam/-/raw/main/schema/bam.schema.json",
+    "description": "bam task runner configuration",
+    "name": "bam",
+    "fileMatch": [
+      "bam.yaml",
+      ".bam.yaml",
+      "bam.toml",
+      ".bam.toml"
     ]
   },
   {
@@ -5584,6 +5612,14 @@ export const schemata =
       "gitresume.yml",
       "*.gitresume.yaml",
       "*.gitresume.yml"
+    ]
+  },
+  {
+    "url": "https://www.schemastore.org/gleam.json",
+    "description": "Configuration of a Gleam package",
+    "name": "Gleam",
+    "fileMatch": [
+      "gleam.toml"
     ]
   },
   {
@@ -9349,6 +9385,14 @@ export const schemata =
     "name": "PyProject",
     "fileMatch": [
       "pyproject.toml"
+    ]
+  },
+  {
+    "url": "https://raw.githubusercontent.com/facebook/pyrefly/main/schemas/pyrefly.json",
+    "description": "Configuration file for Pyrefly, a type checker and language server for Python",
+    "name": "Pyrefly",
+    "fileMatch": [
+      "pyrefly.toml"
     ]
   },
   {
@@ -16272,6 +16316,42 @@ export const schemata =
     "fileMatch": [
       "*.vsbom.json",
       "vsbom.json"
+    ]
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Presencis-com/bom-schemas/main/schemas/living-vsbom.schema.json",
+    "description": "Presencis Living Verified Software Bill of Materials (presencis-living-vsbom-v1)",
+    "name": "Presencis Living VSBOM",
+    "fileMatch": [
+      "*.living-vsbom.json",
+      "living-vsbom.json"
+    ]
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Presencis-com/bom-schemas/main/schemas/bom-composition.schema.json",
+    "description": "Presencis Quad-BOM Composition Root manifest (presencis-bom-composition-v1)",
+    "name": "Presencis BOM Composition",
+    "fileMatch": [
+      "*.bom-composition.json",
+      "bom-composition.json"
+    ]
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Presencis-com/bom-schemas/main/schemas/lip-compute.schema.json",
+    "description": "Presencis Hardware-Attested Compute, Energy, Memory, and Parity Receipt (presencis-lip-compute-v1)",
+    "name": "Presencis LIP-COMPUTE",
+    "fileMatch": [
+      "*.lip-compute.json",
+      "lip-compute.json"
+    ]
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Presencis-com/bom-schemas/main/schemas/metered-receipt.schema.json",
+    "description": "Presencis Non-Custodial Spend-Cap and Delivery-versus-Payment Receipt (presencis-metered-receipt-v1)",
+    "name": "Presencis Metered Receipt",
+    "fileMatch": [
+      "*.metered-receipt.json",
+      "metered-receipt.json"
     ]
   },
   {
