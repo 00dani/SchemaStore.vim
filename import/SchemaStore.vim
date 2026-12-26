@@ -8336,6 +8336,14 @@ export const schemata =
     ]
   },
   {
+    "url": "https://robertgentel.github.io/open-race-record/schema/orr.schema.json",
+    "description": "Race results, seasons, standings and related racing records",
+    "name": "Open Race Record (ORR)",
+    "fileMatch": [
+      "*.orr.json"
+    ]
+  },
+  {
     "url": "https://www.schemastore.org/opensrm.json",
     "description": "Open Service Reliability Manifest - Define service reliability requirements as code",
     "name": "OpenSRM",
@@ -16410,6 +16418,17 @@ export const schemata =
     "fileMatch": [
       "**/.forgejo/workflows/*.yml",
       "**/.forgejo/workflows/*.yaml"
+    ]
+  },
+  {
+    "url": "https://w3id.org/cldif/schema/0.1",
+    "description": "Causal Loop Diagram Interchange Format model file",
+    "name": "CLDIF",
+    "versions": {
+      "0.1": "https://w3id.org/cldif/schema/0.1"
+    },
+    "fileMatch": [
+      "*.cldif.json"
     ]
   }
 ]
