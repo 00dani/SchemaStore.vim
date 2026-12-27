@@ -1285,6 +1285,7 @@ export const schemata =
       "nightly": "https://raw.githubusercontent.com/ClementTsang/bottom/main/schema/nightly/bottom.json",
       "0.11": "https://raw.githubusercontent.com/ClementTsang/bottom/main/schema/v0.11/bottom.json",
       "0.14.9": "https://raw.githubusercontent.com/ClementTsang/bottom/main/schema/v0.14.9/bottom.json",
+      "0.16.0": "https://raw.githubusercontent.com/ClementTsang/bottom/main/schema/v0.16.0/bottom.json",
       "0.13.0": "https://raw.githubusercontent.com/ClementTsang/bottom/main/schema/v0.13.0/bottom.json",
       "0.9": "https://raw.githubusercontent.com/ClementTsang/bottom/main/schema/v0.9/bottom.json",
       "0.14.7": "https://raw.githubusercontent.com/ClementTsang/bottom/main/schema/v0.14.7/bottom.json",
@@ -1841,8 +1842,8 @@ export const schemata =
     ]
   },
   {
-    "url": "https://raw.githubusercontent.com/jfrog/frogbot/master/schema/frogbot-schema.json",
-    "description": "The Frogbot configuration required to scan Git repositories",
+    "url": "https://raw.githubusercontent.com/jfrog/frogbot/v2_main/schema/frogbot-schema.json",
+    "description": "Frogbot v2 configuration for scanning Git repositories",
     "name": "Frogbot Config",
     "fileMatch": [
       "frogbot-config.yml"
@@ -2893,6 +2894,14 @@ export const schemata =
     ]
   },
   {
+    "url": "https://www.dadl.ai/schema/v0.2.json",
+    "description": "DADL (Dunkel API Description Language) file, describes a REST API as MCP tools for LLM agents (used by ToolMesh)",
+    "name": "DADL",
+    "fileMatch": [
+      "*.dadl"
+    ]
+  },
+  {
     "url": "https://raw.githubusercontent.com/momentiq-ai/cerebe/main/schemas/darkfactory/v1.json",
     "description": "Unified darkfactory.yaml for the Cerebe / Dark Factory CLI (doctrine, deny, hooks, MCP, critics, policy)",
     "name": "Dark Factory consumer config",
@@ -3654,6 +3663,14 @@ export const schemata =
       "samconfig.toml",
       "samconfig.yaml",
       "samconfig.yml"
+    ]
+  },
+  {
+    "url": "https://raw.githubusercontent.com/aws-greengrass/aws-greengrass-gdk-cli/main/gdk/static/config_schema.json",
+    "description": "Configuration file for the AWS IoT Greengrass Development Kit (GDK) CLI",
+    "name": "AWS IoT Greengrass GDK CLI configuration",
+    "fileMatch": [
+      "gdk-config.json"
     ]
   },
   {
@@ -4789,7 +4806,7 @@ export const schemata =
     ]
   },
   {
-    "url": "https://www.schemastore.org/electron-builder.json",
+    "url": "https://unpkg.com/app-builder-lib/scheme.json",
     "description": "electron-build configuration file",
     "name": "electron-builder configuration file",
     "fileMatch": [
@@ -4977,7 +4994,7 @@ export const schemata =
     "description": "F-Droid Data app metadata files",
     "name": "F-Droid Data metadata",
     "fileMatch": [
-      "**/metadata/*.yml"
+      "**/metadata/?*.?*.yml"
     ]
   },
   {
@@ -6128,6 +6145,14 @@ export const schemata =
       "hydra.yml",
       "hydra.yaml",
       "hydra.toml"
+    ]
+  },
+  {
+    "url": "https://hydrometer-ds.com/schemas/config.v1.json",
+    "description": "Hydrometer design system adoption config",
+    "name": "Hydrometer",
+    "fileMatch": [
+      "ds-scanner.config.json"
     ]
   },
   {
@@ -7544,7 +7569,7 @@ export const schemata =
     ]
   },
   {
-    "url": "https://raw.githubusercontent.com/cppalliance/mrdocs/refs/heads/master/docs/mrdocs.schema.json",
+    "url": "https://raw.githubusercontent.com/cppalliance/mrdocs/refs/heads/master/docs/modules/ROOT/attachments/schemas/config/mrdocs.schema.json",
     "description": "MrDocs configuration file",
     "name": "mrdocs.yml",
     "fileMatch": [
@@ -9460,8 +9485,10 @@ export const schemata =
     "description": "Rattler-build recipe",
     "name": "Rattler-build",
     "fileMatch": [
-      "recipe.yaml",
-      "recipe.yml"
+      "**/recipe/recipe.yaml",
+      "**/recipe/recipe.yml",
+      "**/recipes/*/recipe.yaml",
+      "**/recipes/*/recipe.yml"
     ]
   },
   {
@@ -12458,9 +12485,14 @@ export const schemata =
     "fileMatch": []
   },
   {
-    "url": "https://raw.githubusercontent.com/Neotys-Labs/neoload-cli/master/resources/as-code.latest.schema.json",
+    "url": "https://raw.githubusercontent.com/Neotys-Labs/neoload-models/v3/schemas/v3.2/as-code.schema.json",
     "description": "Neotys as-code load test specification. Documentation: https://github.com/Neotys-Labs/neoload-cli",
     "name": "neoload",
+    "versions": {
+      "3.0": "https://raw.githubusercontent.com/Neotys-Labs/neoload-models/v3/schemas/v3.0/as-code.schema.json",
+      "3.1": "https://raw.githubusercontent.com/Neotys-Labs/neoload-models/v3/schemas/v3.1/as-code.schema.json",
+      "3.2": "https://raw.githubusercontent.com/Neotys-Labs/neoload-models/v3/schemas/v3.2/as-code.schema.json"
+    },
     "fileMatch": [
       ".nl.yaml",
       ".nl.yml",
