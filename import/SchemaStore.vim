@@ -2756,7 +2756,8 @@ export const schemata =
     "description": "Configuration file for Claude Code",
     "name": "Claude Code Settings",
     "fileMatch": [
-      "**/.claude/settings.json"
+      "**/.claude/settings.json",
+      "**/.claude/settings.local.json"
     ]
   },
   {
@@ -3106,6 +3107,25 @@ export const schemata =
     "fileMatch": [
       "**/.deploystack/config.yml",
       "**/.deploystack/config.yaml"
+    ]
+  },
+  {
+    "url": "https://www.schemastore.org/depot.json",
+    "description": "Depot project configuration file",
+    "name": "Depot",
+    "fileMatch": [
+      "depot.json",
+      "depot.yml",
+      "depot.yaml"
+    ]
+  },
+  {
+    "url": "https://www.schemastore.org/depot-ci-workflow.json",
+    "description": "YAML Depot CI workflow",
+    "name": "Depot CI Workflow",
+    "fileMatch": [
+      "**/.depot/workflows/*.yml",
+      "**/.depot/workflows/*.yaml"
     ]
   },
   {
@@ -4179,7 +4199,10 @@ export const schemata =
     "name": "dockerd.json",
     "fileMatch": [
       "dockerd.json",
-      "docker.json"
+      "docker.json",
+      "**/docker/daemon.json",
+      "**/.docker/daemon.json",
+      "**/docker/config/daemon.json"
     ]
   },
   {
@@ -5182,7 +5205,7 @@ export const schemata =
     ]
   },
   {
-    "url": "https://raw.githubusercontent.com/knative/func/latest-release/schema/func_yaml-schema.json",
+    "url": "https://raw.githubusercontent.com/knative/func/main/schema/func_yaml-schema.json",
     "description": "Knative Functions func.yaml files",
     "name": "Knative Functions - func.yaml",
     "versions": {
@@ -6390,10 +6413,12 @@ export const schemata =
     ]
   },
   {
-    "url": "https://raw.githubusercontent.com/jdx/jactionlint/main/schema/jactionlint-config.json",
-    "description": "Configuration file for jactionlint",
-    "name": "jactionlint",
+    "url": "https://raw.githubusercontent.com/jdx/arbitre/main/schema/arbitre-config.json",
+    "description": "Configuration file for arbitre, a linter and local runner for GitHub Actions, formerly jactionlint",
+    "name": "arbitre",
     "fileMatch": [
+      "**/.github/arbitre.yaml",
+      "**/.github/arbitre.yml",
       "**/.github/jactionlint.yaml",
       "**/.github/jactionlint.yml"
     ]
@@ -8224,6 +8249,7 @@ export const schemata =
     "description": "OpsTruss project file",
     "name": "OpsTruss",
     "versions": {
+      "0.1": "https://opstruss.github.io/v0.1/schema/project.json",
       "1.0": "https://opstruss.github.io/v1.0/schema/project.json"
     },
     "fileMatch": [
@@ -8235,6 +8261,7 @@ export const schemata =
     "description": "OpsTruss plugin file",
     "name": "OpsTruss plugin",
     "versions": {
+      "0.1": "https://opstruss.github.io/v0.1/schema/plugin.json",
       "1.0": "https://opstruss.github.io/v1.0/schema/plugin.json"
     },
     "fileMatch": [
@@ -8246,6 +8273,7 @@ export const schemata =
     "description": "OpsTruss catalog file",
     "name": "OpsTruss catalog",
     "versions": {
+      "0.1": "https://opstruss.github.io/v0.1/schema/catalog.json",
       "1.0": "https://opstruss.github.io/v1.0/schema/catalog.json"
     },
     "fileMatch": [
@@ -8326,6 +8354,15 @@ export const schemata =
     "fileMatch": [
       "*.odps.yaml",
       "*.odps.yml"
+    ]
+  },
+  {
+    "url": "https://www.schemastore.org/ohqs-form-v1.json",
+    "description": "Bilingual (English and Spanish) residential home-project scope form for the Open Home Quote Standard (OHQS v1)",
+    "name": "Open Home Quote Standard (OHQS) v1 Form",
+    "fileMatch": [
+      "*.ohqs.json",
+      "ohqs.form.json"
     ]
   },
   {
@@ -9069,6 +9106,14 @@ export const schemata =
       ".prettierrc.json",
       ".prettierrc.yml",
       ".prettierrc.yaml"
+    ]
+  },
+  {
+    "url": "https://prifinance.com/registration/licenses-file/schema.json",
+    "description": "Licenses of a payment, crypto or investment firm, each with a link to the official register",
+    "name": "prifinance-licenses.json",
+    "fileMatch": [
+      "prifinance-licenses.json"
     ]
   },
   {
@@ -10148,6 +10193,34 @@ export const schemata =
       "**/.semgrep/**.yml",
       ".semgrep.yaml",
       ".semgrep.yml"
+    ]
+  },
+  {
+    "url": "https://github.com/ExaDev/sendforth/releases/latest/download/sendforth.schema.json",
+    "description": "Configuration of the release tool sendforth",
+    "name": "sendforth",
+    "fileMatch": [
+      ".sendforthrc",
+      ".sendforthrc.json",
+      ".sendforthrc.jsonc",
+      ".sendforthrc.yaml",
+      ".sendforthrc.yml",
+      ".sendforthrc.toml",
+      ".sendforth.config.json",
+      ".sendforth.config.jsonc",
+      ".sendforth.config.yaml",
+      ".sendforth.config.yml",
+      ".sendforth.config.toml",
+      "sendforth.config.json",
+      "sendforth.config.jsonc",
+      "sendforth.config.yaml",
+      "sendforth.config.yml",
+      "sendforth.config.toml",
+      "sendforth.json",
+      "sendforth.jsonc",
+      "sendforth.yaml",
+      "sendforth.yml",
+      "sendforth.toml"
     ]
   },
   {
@@ -15706,7 +15779,7 @@ export const schemata =
     "name": "Ethereum ERC1155"
   },
   {
-    "url": "https://www.schemastore.org/qwen-code-settings.json",
+    "url": "https://raw.githubusercontent.com/QwenLM/qwen-code/main/packages/vscode-ide-companion/schemas/settings.schema.json",
     "description": "Configuration file for Qwen Code",
     "name": "Qwen Code Settings",
     "fileMatch": [
@@ -16461,6 +16534,20 @@ export const schemata =
     },
     "fileMatch": [
       "*.cldif.json"
+    ]
+  },
+  {
+    "url": "https://ztds.ai/schemas/network-attestation/v1.json",
+    "description": "Zero-Trust Data Sanitization (ZTDS RFC v1.0) cryptographic network attestation receipt",
+    "name": "ZTDS Network Attestation Receipt (NAR v1.0)",
+    "versions": {
+      "1.0": "https://ztds.ai/schemas/network-attestation/v1.json"
+    },
+    "fileMatch": [
+      "ztds-attestation.json",
+      "*.ztds-attestation.json",
+      "ztds-nar.json",
+      "*.ztds-nar.json"
     ]
   }
 ]
