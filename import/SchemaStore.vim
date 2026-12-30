@@ -9680,6 +9680,7 @@ export const schemata =
     "description": "replit.com, a cloud IDE and code runner",
     "name": "Replit config",
     "fileMatch": [
+      ".replit",
       "replit.toml"
     ]
   },
